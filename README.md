@@ -2,6 +2,9 @@
 DC-DC buck-boost power converter up to 4A
 ![module picture](schematic.png "from module")
 
+![3d picture](3drender.png "redesigned 3d render")
+
+
 Very good power module, can be bought from many online places already assembled. 
 for example: https://www.amazon.com/HiLetgo-Adjustable-DC3-0-30V-DC5-35V-Converter/dp/B00LP2LZ4M/
 and: https://www.win-source.net/products/detail/xlsemi/xl6009.html
