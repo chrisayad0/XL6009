@@ -23,4 +23,4 @@ https://www.mouser.com/ProductDetail/KEMET/MPX1D1250L330?qs=P1JMDcb91o464txG3362
 Diode
 5A obv
 
-Switch Cap 47 uF ceramic (still shopping)
+Switch Cap 20 uF ceramic (still shopping)
